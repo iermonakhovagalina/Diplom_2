@@ -27,6 +27,3 @@ def create_user_and_order_and_delete(create_new_user_ande_delete):
     response_body = requests.post(Urls.order_create, json=payload, headers=headers)
 
     yield access_token, response_body
-
-    if access_token:
-        requests.delete(Urls.user_delete, headers={'Authorization': access_token})

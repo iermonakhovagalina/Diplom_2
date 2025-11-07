@@ -38,3 +38,9 @@ Thumbs.db
 .secrets
 config_local.py
 .ipynb_checkpoints
+# Test artifacts
+allure_results/
+allure-report/
+.pytest_cache/
+__pycache__/
+venv/
